@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recipe Book | Payal Dhage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🍽 My Recipe Book</h1>
+    <form id="recipe-form">
+      <input type="text" id="title" placeholder="🍛 Recipe Name" required />
+      <textarea id="ingredients" placeholder="🧂 Ingredients (comma separated)" required></textarea>
+      <input type="url" id="image" placeholder="📸 Image URL (optional)" />
+      <button type="submit">➕ Add Recipe</button>
+    </form>
+    
+    <h2>📋 Saved Recipes</h2>
+    <div id="recipe-list"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
